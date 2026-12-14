@@ -214,11 +214,12 @@ def build():
     story += section_block("EXPERIENCE")
     story.append(
         job(
-            ".NET Backend Developer - Commercial Project",
+            "Full-Stack Software Engineer (.NET / React)",
             "AutoAlexDE",
             "2026 - Present",
             [
                 "Developed and maintained a production-ready ASP.NET Core backend for an automotive business with a car catalog, customer requests, users, and admin operations.",
+                "Developed React frontend interfaces and integrated them with the ASP.NET Core API.",
                 "Configured PostgreSQL with Entity Framework Core migrations and domain models for Cars, CarRequests, Users, EmailConfirmationTokens, and PasswordResetTokens.",
                 "Implemented JWT authentication with refresh tokens in HTTP-only cookies, Google login, email confirmation, password reset, and role-based authorization for admin features.",
                 "Integrated Cloudinary image upload/delete for car photos, production CORS configuration, multilingual car descriptions, and GDPR-aware account deletion flows.",

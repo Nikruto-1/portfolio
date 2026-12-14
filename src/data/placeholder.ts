@@ -127,7 +127,7 @@ export const localizedContent: Record<LanguageCode, LocalizedPortfolio> = {
     experience: [
       {
         id: "autoalexde-api-commercial",
-        title: ".NET Backend Developer — Commercial Project",
+        title: "Full-Stack Software Engineer (.NET / React)",
         organization: "AutoAlexDE",
         period: "2026 — Теперішній час",
         description:
@@ -203,7 +203,7 @@ export const localizedContent: Record<LanguageCode, LocalizedPortfolio> = {
     experience: [
       {
         id: "autoalexde-api-commercial",
-        title: ".NET Backend Developer — Commercial Project",
+        title: "Full-Stack Software Engineer (.NET / React)",
         organization: "AutoAlexDE",
         period: "2026 — Present",
         description:
@@ -279,7 +279,7 @@ export const localizedContent: Record<LanguageCode, LocalizedPortfolio> = {
     experience: [
       {
         id: "autoalexde-api-commercial",
-        title: ".NET Backend Developer — Kommersiellt projekt",
+        title: "Full-Stack Software Engineer (.NET / React)",
         organization: "AutoAlexDE",
         period: "2026 — Nu",
         description:
