@@ -25,6 +25,7 @@ const backendStack = [
   ".NET 7",
   ".NET 6 LTS",
   "C#",
+  "Java",
   "ASP.NET Core",
   "ASP.NET MVC",
   "Web API",
@@ -125,9 +126,9 @@ export const localizedContent: Record<LanguageCode, LocalizedPortfolio> = {
           "Розробляв і підтримував production-ready backend для автомобільного бізнесу на ASP.NET Core. Побудував API для каталогу авто, клієнтських заявок, користувачів та адмінських операцій; налаштовував PostgreSQL через Entity Framework Core, міграції та доменні моделі для Cars, CarRequests, Users, EmailConfirmationTokens і PasswordResetTokens. Реалізував JWT authentication з refresh tokens у HTTP-only cookies, Google login, email confirmation, password reset, role-based authorization, CORS для production-доменів, Cloudinary інтеграцію для завантаження й видалення фото, мультимовні описи авто та GDPR-aware функції: видалення акаунта, обробку персональних даних і маскування VIN у публічних відповідях API.",
       },
       {
-        id: "nordic-code-solutions",
+        id: "univera",
         title: ".NET Developer",
-        organization: "Nordic Code Solutions",
+        organization: "Univera",
         period: "Червень 2023 — Липень 2026",
         description:
           "Працював над комерційними вебзастосунками для малого та середнього бізнесу, розробляючи backend-рішення на .NET 6-10 / ASP.NET Core та інтеграції з базами даних. Проєктував REST API, DTO-моделі та сервісний шар, оптимізував SQL-запити, працював з Entity Framework Core, SQL Server і PostgreSQL, впроваджував авторизацію, валідацію даних, Swagger-документацію та UI-інтеграції з React/TypeScript. Брав участь у код-рев'ю, рефакторингу легасі-модулів, міграції на сучаснішу .NET-архітектуру та впровадженні GDPR-aware підходів до обробки персональних даних.",
@@ -193,9 +194,9 @@ export const localizedContent: Record<LanguageCode, LocalizedPortfolio> = {
           "Developed and maintained a production-ready backend for an automotive business with ASP.NET Core. Built APIs for the car catalog, customer requests, users, and admin operations; configured PostgreSQL with Entity Framework Core, migrations, and domain models for Cars, CarRequests, Users, EmailConfirmationTokens, and PasswordResetTokens. Implemented JWT authentication with refresh tokens in HTTP-only cookies, Google login, email confirmation, password reset, role-based authorization, production CORS configuration, Cloudinary image upload/delete, multilingual car descriptions, and GDPR-aware features including account deletion, personal data handling, and VIN masking in public API responses.",
       },
       {
-        id: "nordic-code-solutions",
+        id: "univera",
         title: ".NET Developer",
-        organization: "Nordic Code Solutions",
+        organization: "Univera",
         period: "June 2023 — July 2026",
         description:
           "Worked on commercial web applications for small and medium-sized businesses, building backend solutions with .NET 6-10 / ASP.NET Core and database integrations. Designed REST APIs, DTO models, and service-layer logic; optimized SQL queries; worked with Entity Framework Core, SQL Server, and PostgreSQL; implemented authentication, data validation, Swagger documentation, and React/TypeScript UI integrations. Participated in code reviews, refactored legacy modules, helped migrate systems toward a more modern .NET architecture, and applied GDPR-aware approaches to personal data handling.",
@@ -261,9 +262,9 @@ export const localizedContent: Record<LanguageCode, LocalizedPortfolio> = {
           "Utvecklade och underhöll en production-ready backend för en bilverksamhet med ASP.NET Core. Byggde API:er för bilkatalog, kundförfrågningar, användare och adminfunktioner; konfigurerade PostgreSQL med Entity Framework Core, migrations och domänmodeller för Cars, CarRequests, Users, EmailConfirmationTokens och PasswordResetTokens. Implementerade JWT-autentisering med refresh tokens i HTTP-only cookies, Google login, e-postbekräftelse, lösenordsåterställning, rollbaserad auktorisering, CORS för produktionsdomäner, Cloudinary-integrering för uppladdning/borttagning av bilder, flerspråkiga bilbeskrivningar och GDPR-medvetna funktioner som kontoborttagning, hantering av personuppgifter och maskering av VIN i publika API-svar.",
       },
       {
-        id: "nordic-code-solutions",
+        id: "univera",
         title: ".NET-utvecklare",
-        organization: "Nordic Code Solutions",
+        organization: "Univera",
         period: "Juni 2023 — Juli 2026",
         description:
           "Arbetade med kommersiella webbapplikationer för små och medelstora företag och byggde backend-lösningar med .NET 6-10 / ASP.NET Core samt databasintegrationer. Designade REST API:er, DTO-modeller och servicelager; optimerade SQL-frågor; arbetade med Entity Framework Core, SQL Server och PostgreSQL; implementerade autentisering, datavalidering, Swagger-dokumentation och UI-integreringar med React/TypeScript. Deltog i kodgranskningar, refaktorering av legacy-moduler, migrering mot modernare .NET-arkitektur och GDPR-medveten hantering av personuppgifter.",
