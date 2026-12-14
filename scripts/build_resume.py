@@ -218,12 +218,14 @@ def build():
             "AutoAlexDE",
             "2026 - Present",
             [
-                "Developed and maintained a production-ready ASP.NET Core backend for an automotive business with a car catalog, customer requests, users, and admin operations.",
-                "Developed React frontend interfaces and integrated them with the ASP.NET Core API.",
-                "Configured PostgreSQL with Entity Framework Core migrations and domain models for Cars, CarRequests, Users, EmailConfirmationTokens, and PasswordResetTokens.",
-                "Implemented JWT authentication with refresh tokens in HTTP-only cookies, Google login, email confirmation, password reset, and role-based authorization for admin features.",
-                "Integrated Cloudinary image upload/delete for car photos, production CORS configuration, multilingual car descriptions, and GDPR-aware account deletion flows.",
-                "Reduced public data exposure by masking VIN values for anonymous users and keeping sensitive authentication data in secure cookies.",
+                "Built ASP.NET Core APIs and React interfaces for the car catalog, customer requests, user accounts, and admin operations.",
+                "Implemented JWT and refresh-token authentication in HTTP-only cookies, Google login, email confirmation, password reset, role-based access, and production CORS.",
+                "Designed PostgreSQL domain models and EF Core migrations; implemented database-side catalog filtering and pagination with AsNoTracking reads.",
+                "Integrated Cloudinary image upload/deletion, multilingual car content, GDPR-aware account deletion, and public VIN masking.",
+                "Wrote unit and integration tests with xUnit, ASP.NET Core TestServer, and SQLite, plus React component and API-client tests.",
+                "Configured GitHub Actions for frontend/backend builds and automated checks, with a dev/main release workflow.",
+                "Set up and maintained production deployments on Netlify and Railway, including HTTPS, API proxying, and cache headers.",
+                "Improved website performance through lazy loading, responsive images, search caching, and database query optimizations.",
             ],
         )
     )
