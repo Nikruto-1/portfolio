@@ -102,6 +102,14 @@ export const localizedContent: Record<LanguageCode, LocalizedPortfolio> = {
     ],
     projects: [
       {
+        id: "corpspeak",
+        title: "Nickolas CorpSpeak",
+        description: "Особистий open-source проєкт: двомовний AI-застосунок для перефразування робочих повідомлень, пояснення корпоративного жаргону та аналізу листів. Розвинув оригінальний Corpspeak від Roman Belov у вебзастосунок: React/TypeScript-інтерфейс, серверна інтеграція Groq API, Redis для квот і лімітів запитів, локальна історія та автоматизовані перевірки. Вебадаптація на основі open-source проєкту зі збереженням авторства та MIT-ліцензії.",
+        tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Vercel Functions", "Groq API", "Upstash Redis"],
+        githubUrl: "https://github.com/Nikruto-1/corpspeak-ua",
+        demoUrl: "https://corpspeak-ua.vercel.app/",
+      },
+      {
         id: "autoalexde-api",
         title: "AutoAlexDE",
         description:
@@ -170,6 +178,14 @@ export const localizedContent: Record<LanguageCode, LocalizedPortfolio> = {
     ],
     projects: [
       {
+        id: "corpspeak",
+        title: "Nickolas CorpSpeak",
+        description: "Personal open-source project: a bilingual AI tool for rewriting workplace messages, decoding corporate jargon, and analyzing emails. Extended Roman Belov's original Corpspeak into a web application with a React/TypeScript interface, server-side Groq API integration, Redis-backed quotas and rate limits, browser-local history, and automated checks. An open-source web adaptation retaining the original attribution and MIT license.",
+        tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Vercel Functions", "Groq API", "Upstash Redis"],
+        githubUrl: "https://github.com/Nikruto-1/corpspeak-ua",
+        demoUrl: "https://corpspeak-ua.vercel.app/en/",
+      },
+      {
         id: "autoalexde-api",
         title: "AutoAlexDE",
         description:
@@ -237,6 +253,14 @@ export const localizedContent: Record<LanguageCode, LocalizedPortfolio> = {
       { category: "Mjuka färdigheter", items: ["Problemlösning", "Kommunikation", "Anpassningsförmåga", "Teamarbete", "Tidshantering", "Noggrannhet"] },
     ],
     projects: [
+      {
+        id: "corpspeak",
+        title: "Nickolas CorpSpeak",
+        description: "Personligt open source-projekt: ett tvåspråkigt AI-verktyg för att omformulera arbetsmeddelanden, förklara företagsjargong och analysera e-post. Vidareutvecklade Roman Belovs ursprungliga Corpspeak till en webbapplikation med React/TypeScript, serverbaserad Groq API-integration, Redis för kvoter och anropsbegränsning, lokal historik i webbläsaren och automatiserade kontroller. Webbanpassning med bevarad upphovsangivelse och MIT-licens.",
+        tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Vercel Functions", "Groq API", "Upstash Redis"],
+        githubUrl: "https://github.com/Nikruto-1/corpspeak-ua",
+        demoUrl: "https://corpspeak-ua.vercel.app/en/",
+      },
       {
         id: "autoalexde-api",
         title: "AutoAlexDE",
